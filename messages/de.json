@@ -1,0 +1,282 @@
+{
+  "Hero": {
+    "title1": "Strategische Beratung &",
+    "title2": "Internationale Projektentwicklung",
+    "subtitle": "Die AP Consulting GmbH begleitet Projekte, Geschäftsmodelle und Unternehmensstrukturen in verschiedenen wirtschaftlichen Bereichen und verbindet operative Umsetzung mit strategischer Beratung.",
+    "button": "Beratung anfragen"
+  },
+  "WhoWeAre": {
+    "title": "Wer wir sind",
+    "p1": "Die AP Consulting GmbH mit Sitz in Vaduz, Liechtenstein, ist ein Beratungs- und Consultingunternehmen mit Fokus auf Projektmanagement, Projektentwicklung sowie unternehmerische und wirtschaftliche Strukturierung.",
+    "p2": "Die Gesellschaft begleitet Projekte, Geschäftsmodelle und Unternehmensstrukturen in verschiedenen wirtschaftlichen Bereichen und verbindet operative Umsetzung mit strategischer Beratung."
+  },
+  "About": {
+    "title": "Über uns",
+    "valuesTitle": "UNTERNEHMENSWERTE",
+    "values": [
+      "Strategisches Denken",
+      "Nachhaltige Strukturen",
+      "Internationale Perspektive",
+      "Unternehmerische Verantwortung",
+      "Diskrete und professionelle Zusammenarbeit"
+    ],
+    "managementTitle": "GESCHÄFTSFÜHRUNG",
+    "management": [
+      {
+        "name": "Vitalij Goriunov",
+        "role": "Geschäftsführer mit Einzelunterschrift"
+      },
+      {
+        "name": "Andrei Pitkowski",
+        "role": "Geschäftsführer & Gesellschafter mit Einzelunterschrift"
+      }
+    ],
+    "profileTitle": "Unser Profil & Expertise",
+    "profile": [
+      "Company profile",
+      "Internationale Perspektive",
+      "Diskrete und lösungsorientierte Beratung",
+      "Strategische Planung",
+      "Operative Ausführung",
+      "Business- und Immobilienexpertise"
+    ],
+    "coreValuesTitle": "Unsere Werte",
+    "coreValues": [
+      "Diskretion.",
+      "Struktur.",
+      "Effizienz.",
+      "Langfristige Entwicklung."
+    ],
+    "text": "Die AP Consulting GmbH ist ein international ausgerichtetes Beratungs- und Projektentwicklungsunternehmen mit Sitz in Liechtenstein. Das Unternehmen unterstützt Firmen, Investoren und Projektpartner bei strategischen Entscheidungen, operativem Projektmanagement sowie der Entwicklung nachhaltiger Unternehmens- und Immobilienstrukturen."
+  },
+  "WhatWeDo": {
+    "title": "Was wir tun",
+    "services": [
+      {
+        "title": "CONSULTING & BERATUNG",
+        "items": [
+          "Ein solides Fundament für dein Unternehmen schaffen",
+          "Dein Wachstum verwalten und vorantreiben",
+          "Projektmanagement & Projektentwicklung"
+        ]
+      },
+      {
+        "title": "VERMÖGENS-VERWALTUNG",
+        "items": [
+          "Immobilien & Beteiligungen",
+          "Schutzrechte & Lizenzmodelle"
+        ]
+      },
+      {
+        "title": "UNTERNEHMENS-STRUKTUREN",
+        "items": [
+          "Umgang mit Unternehmenskunden",
+          "Organisation der internen wirtschaftlichen Prozesse des Unternehmens"
+        ]
+      }
+    ]
+  },
+  "Quote": {
+    "text1": "\"Wer darauf hin arbeitet,",
+    "text2": "wird Erfolg haben.\""
+  },
+  "Services": {
+    "title": "Leistungen",
+    "subtitle": "Umfassende Beratungs- und Entwicklungsdienstleistungen für langfristigen Erfolg und nachhaltige Strukturen.",
+    "list": [
+      {
+        "title": "Consulting & Beratung",
+        "short": "Strategische Beratung für Unternehmen, Projekte und Geschäftsstrukturen.",
+        "desc": "Beratungs- und Consultingdienstleistungen für Unternehmen und Projekte.",
+        "items": [
+          "Strategische Beratung für Unternehmen",
+          "Business-Analyse",
+          "Strukturierung von Entscheidungen",
+          "Unterstützung bei der Entwicklungsplanung",
+          "Bewertung strategischer Richtungen"
+        ]
+      },
+      {
+        "title": "Projektmanagement & Projektentwicklung",
+        "short": "Management, Strukturierung und operative Unterstützung komplexer Projekte.",
+        "desc": "Begleitung, Koordination und Strukturierung von Projektentwicklungen.",
+        "items": [
+          "Projektstrukturierung",
+          "Koordination der Phasen",
+          "Operative Unterstützung",
+          "Kommunikation zwischen den Partnern",
+          "Überwachung der Umsetzung"
+        ]
+      },
+      {
+        "title": "Immobilien & Projektentwicklung",
+        "short": "Unterstützung bei immobilienbezogenen Projekten und Entwicklungen.",
+        "desc": "Erwerb, Verwaltung und Verwertung von Immobilien- und Beteiligungsstrukturen.",
+        "items": [
+          "Unterstützung bei Immobilienprojekten",
+          "Projektentwicklung und -strukturierung",
+          "Koordination zwischen Investoren, Bauunternehmern und Partnern",
+          "Operative Analyse",
+          "Unterstützung in der Umsetzungsphase"
+        ]
+      },
+      {
+        "title": "Unternehmensstrukturen & Organisation",
+        "short": "Optimierung interner Prozesse, Unternehmensstrukturierung und operative Organisation.",
+        "desc": "Aufbau und Verwaltung wirtschaftlicher und organisatorischer Unternehmensstrukturen.",
+        "items": [
+          "Optimierung interner Prozesse",
+          "Unternehmensorganisation",
+          "Abteilungsstrukturierung",
+          "Operative Unterstützung",
+          "Effizienzsteigerung der internen Kommunikation"
+        ]
+      },
+      {
+        "title": "Schutzrechte & Lizenzmodelle",
+        "short": "Verwaltung und wirtschaftliche Nutzung von Marken-, Lizenz- und Schutzrechten.",
+        "desc": "Verwaltung und wirtschaftliche Nutzung von Marken-, Lizenz- und Schutzrechten.",
+        "items": []
+      },
+      {
+        "title": "Investitionen & Unternehmensbeteiligungen",
+        "short": "Strukturierung und Management von Investitionen und Unternehmensbeteiligungen.",
+        "desc": "Verwaltung eigener Vermögenswerte und wirtschaftlicher Beteiligungen.",
+        "items": [
+          "Investitionsstrukturierung",
+          "Verwaltung von Unternehmensbeteiligungen",
+          "Unterstützung bei Investitionsprojekten",
+          "Interessenkoordination zwischen Partnern",
+          "Strategische Planung"
+        ]
+      },
+      {
+        "title": "International Business Development",
+        "short": "Unterstützung bei internationalen Geschäftsbeziehungen und strategischen Partnerschaften.",
+        "desc": "Unterstützung bei internationalen Geschäftsbeziehungen und strategischen Partnerschaften.",
+        "items": [
+          "Internationale Geschäftsbeziehungen",
+          "Strategische Kooperationen",
+          "Aufbau von Partnerschaften",
+          "Marktübergreifende Koordination",
+          "Unterstützung international tätiger Unternehmen"
+        ]
+      }
+    ]
+  },
+  "Projects": {
+    "title1": "Projekte /",
+    "title2": "Referenzen",
+    "focus": "Schwerpunktbereiche",
+    "areas": [
+      "Projektentwicklung",
+      "Unternehmensstrukturierung",
+      "Immobilienbezogene Projekte",
+      "Beteiligungsstrukturen",
+      "Strategische Geschäftsentwicklung",
+      "Operative Projektkoordination"
+    ]
+  },
+  "Clients": {
+    "title": "Unsere Kunden",
+    "text": "AP Consulting arbeitet mit Unternehmen, Investoren, Projektentwicklern, Immobilienunternehmen, Generalunternehmern, internationalen Geschäftspartnern und wachstumsorientierten Unternehmern, die <highlight>Struktur, Effizienz, Diskretion und langfristige Entwicklung</highlight> schätzen.",
+    "list": [
+      "Unternehmen",
+      "Investoren",
+      "Projektentwickler",
+      "Immobilienunternehmen",
+      "Generalunternehmer",
+      "Internationale Geschäftspartner",
+      "Wachstumsorientierte Unternehmer"
+    ]
+  },
+  "Approach": {
+    "title": "Wie wir arbeiten",
+    "subtitle": "Unser systematischer Ansatz stellt sicher, dass jedes Projekt mit Präzision, Struktur und Fokus auf langfristige Ergebnisse abgewickelt wird.",
+    "steps": [
+      {
+        "title": "Projektverständnis",
+        "desc": "Analyse der Ziele, des Kontexts und der beteiligten Partner."
+      },
+      {
+        "title": "Strategische Strukturierung",
+        "desc": "Schaffung einer klaren Struktur für das Projekt, die Investition oder das Geschäft."
+      },
+      {
+        "title": "Operative Koordination",
+        "desc": "Koordination von Phasen, Kommunikation und Prozessen."
+      },
+      {
+        "title": "Unterstützung bei der Umsetzung",
+        "desc": "Unterstützung bis zur praktischen Realisierung des Projekts."
+      },
+      {
+        "title": "Langfristige Entwicklung",
+        "desc": "Fokus auf Effizienz, Stabilität und langfristige Entwicklung."
+      }
+    ]
+  },
+  "Contact": {
+    "title1": "Lass uns zusammen",
+    "title2": "arbeiten",
+    "pageTitle": "Kontakt",
+    "subtitle": "Kontaktieren Sie uns, um Ihr Projekt, Unternehmensstrukturierung oder strategischen Beratungsbedarf zu besprechen.",
+    "directContact": "Direktkontakt"
+  },
+  "Navigation": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "services": "Leistungen",
+    "clients": "Kunden",
+    "approach": "Ansatz",
+    "contact": "Kontakt"
+  },
+  "Footer": {
+    "text": "Strukturen schaffen. Nachhaltig wachsen. Strategische Beratung & Internationale Projektentwicklung.",
+    "contact": "Kontakt",
+    "legal": "Rechtliches",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "Legal": {
+    "impressum": {
+      "title": "Impressum",
+      "company": "AP Consulting GmbH",
+      "address1": "Buchenweg 6",
+      "address2": "FL-9490 Vaduz",
+      "address3": "Liechtenstein",
+      "email": "info@AP-Consulting.li",
+      "register": "Handelsregister-Nr.: FL-0002.727.534-8",
+      "management": "Geschäftsführung:",
+      "directors": "Vitalij Goriunov (Geschäftsführer mit Einzelunterschrift), Andrei Pitkowski (Geschäftsführer & Gesellschafter mit Einzelunterschrift)"
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "intro": "Diese Datenschutzerklärung erläutert, wie wir Ihre personenbezogenen Daten in Übereinstimmung mit der Datenschutz-Grundverordnung (DSGVO) erheben, verwenden und schützen.",
+      "controller": "Verantwortliche Stelle",
+      "controllerDesc": "Die für die Verarbeitung personenbezogener Daten auf dieser Website verantwortliche Stelle ist:",
+      "collection": "Erhebung und Verarbeitung personenbezogener Daten",
+      "collectionDesc": "Wir verarbeiten personenbezogene Daten nur, wenn dies unbedingt erforderlich ist. Wenn Sie uns kontaktieren (z. B. über das Kontaktformular, per E-Mail oder Telefon), werden die von Ihnen angegebenen Daten (wie Name, E-Mail-Adresse, Telefonnummer und Projektdetails) zum Zwecke der Beantwortung Ihrer Anfrage verarbeitet.",
+      "rights": "Ihre Rechte",
+      "rightsDesc": "Sie haben das Recht auf Auskunft, Berichtigung oder Löschung Ihrer personenbezogenen Daten. Sie können auch der Verarbeitung Ihrer Daten jederzeit widersprechen."
+    },
+    "terms": {
+      "title": "Allgemeine Geschäftsbedingungen (AGB)",
+      "intro": "Allgemeine Geschäftsbedingungen für die Dienstleistungen der AP Consulting GmbH.",
+      "scope": "1. Geltungsbereich",
+      "scopeDesc": "Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge, Beratungsdienstleistungen und sonstigen Geschäftsbeziehungen zwischen der AP Consulting GmbH und ihren Kunden.",
+      "services": "2. Leistungen",
+      "servicesDesc": "Das Unternehmen bietet Beratungs- und Consultingdienstleistungen mit den Schwerpunkten Projektmanagement, Projektentwicklung und Unternehmensstrukturierung an. Der genaue Leistungsumfang wird in individuellen Vereinbarungen festgelegt."
+    },
+    "cookies": {
+      "title": "Cookie-Einstellungen",
+      "intro": "Wir verwenden unbedingt notwendige Cookies, um die grundlegende Funktionalität der Website zu gewährleisten.",
+      "desc": "Unsere Website verwendet ohne Ihre ausdrückliche Zustimmung keine Tracking- oder Analyse-Cookies. Es werden nur technische Sitzungs-Cookies verwendet, die für das ordnungsgemäße Funktionieren des Servers erforderlich sind."
+    },
+    "disclaimer": {
+      "title": "Haftungsausschluss",
+      "intro": "Die auf dieser Website bereitgestellten Informationen sind allgemeiner Natur und stellen keine individuelle Beratung dar.",
+      "liability": "Haftung für Inhalte",
+      "liabilityDesc": "Obwohl wir bestrebt sind, die Informationen auf unserer Website aktuell und korrekt zu halten, übernehmen wir keine Haftung für die Richtigkeit, Vollständigkeit oder Aktualität der Inhalte."
+    }
+  }
+}

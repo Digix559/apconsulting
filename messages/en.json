@@ -1,0 +1,282 @@
+{
+  "Hero": {
+    "title1": "Strategic Consulting &",
+    "title2": "International Project Development",
+    "subtitle": "AP Consulting GmbH supports companies, investments and development projects with strategic expertise, operational structure and international perspective.",
+    "button": "Request a consultation"
+  },
+  "WhoWeAre": {
+    "title": "Who we are",
+    "p1": "AP Consulting GmbH, based in Vaduz, Liechtenstein, is an advisory and consulting company focusing on project management, project development, as well as corporate and economic structuring.",
+    "p2": "The company supports projects, business models and corporate structures in various economic areas and combines operational implementation with strategic consulting."
+  },
+  "About": {
+    "title": "About us",
+    "valuesTitle": "CORPORATE VALUES",
+    "values": [
+      "Strategic Thinking",
+      "Sustainable Structures",
+      "International Perspective",
+      "Corporate Responsibility",
+      "Discreet and professional cooperation"
+    ],
+    "managementTitle": "MANAGEMENT",
+    "management": [
+      {
+        "name": "Vitalij Goriunov",
+        "role": "Managing Director with sole signatory rights"
+      },
+      {
+        "name": "Andrei Pitkowski",
+        "role": "Managing Director & Partner with sole signatory rights"
+      }
+    ],
+    "profileTitle": "Our Profile & Expertise",
+    "profile": [
+      "Company profile",
+      "International perspective",
+      "Discreet and solution-oriented consulting",
+      "Strategic planning",
+      "Operational execution",
+      "Business and real estate expertise"
+    ],
+    "coreValuesTitle": "Core Values",
+    "coreValues": [
+      "Discretion.",
+      "Structure.",
+      "Efficiency.",
+      "Long-term development."
+    ],
+    "text": "AP Consulting GmbH is an internationally oriented consulting and project development company based in Liechtenstein. The company supports firms, investors, and project partners in making strategic decisions, operational project management, and developing sustainable corporate and real estate structures."
+  },
+  "WhatWeDo": {
+    "title": "What we do",
+    "services": [
+      {
+        "title": "CONSULTING & ADVISORY",
+        "items": [
+          "A solid foundation for your company",
+          "Manage and drive your growth",
+          "Project management & project development"
+        ]
+      },
+      {
+        "title": "WEALTH MANAGEMENT",
+        "items": [
+          "Real estate & participations",
+          "Property rights & licensing models"
+        ]
+      },
+      {
+        "title": "CORPORATE STRUCTURES",
+        "items": [
+          "Dealing with corporate clients",
+          "Organization of internal economic processes of the company"
+        ]
+      }
+    ]
+  },
+  "Quote": {
+    "text1": "\"Those who work towards it,",
+    "text2": "will be successful.\""
+  },
+  "Services": {
+    "title": "Services",
+    "subtitle": "Comprehensive consulting and development services tailored for long-term success and sustainable structures.",
+    "list": [
+      {
+        "title": "Consulting & Advisory",
+        "short": "Strategic consulting for companies, projects and business structures.",
+        "desc": "Advisory and consulting services for companies and projects.",
+        "items": [
+          "Strategic consulting for companies",
+          "Business analysis",
+          "Structuring decisions",
+          "Support in development planning",
+          "Evaluating strategic directions"
+        ]
+      },
+      {
+        "title": "Project management & Project development",
+        "short": "Management, structuring and operational support of complex projects.",
+        "desc": "Support, coordination and structuring of project developments.",
+        "items": [
+          "Project structuring",
+          "Coordination of stages",
+          "Operational support",
+          "Communication between partners",
+          "Tracking implementation"
+        ]
+      },
+      {
+        "title": "Real estate & Participations",
+        "short": "Support for real-estate-related projects and development ventures.",
+        "desc": "Acquisition, management and administration of real estate and participation structures.",
+        "items": [
+          "Support for real estate projects",
+          "Project development and structuring",
+          "Coordination between investors, contractors and partners",
+          "Operational analysis",
+          "Support during implementation phase"
+        ]
+      },
+      {
+        "title": "Corporate structures",
+        "short": "Optimization of internal processes, corporate structuring and operational organization.",
+        "desc": "Development and management of economic and organizational corporate structures.",
+        "items": [
+          "Optimization of internal processes",
+          "Company organization",
+          "Department structuring",
+          "Operational support",
+          "Streamlining internal communication"
+        ]
+      },
+      {
+        "title": "Property rights & Licensing models",
+        "short": "Management and economic use of brand, licensing and property rights.",
+        "desc": "Management and economic use of brand, licensing and property rights.",
+        "items": []
+      },
+      {
+        "title": "Wealth management",
+        "short": "Structuring and management of investments and corporate participations.",
+        "desc": "Management of own assets and economic participations.",
+        "items": [
+          "Investment structuring",
+          "Administration of corporate participations",
+          "Support for investment projects",
+          "Coordination of interests between partners",
+          "Strategic planning"
+        ]
+      },
+      {
+        "title": "International Business Development",
+        "short": "Support in international business relations and strategic partnerships.",
+        "desc": "Support in international business relations and strategic partnerships.",
+        "items": [
+          "International business relations",
+          "Strategic cooperation",
+          "Developing partnerships",
+          "Coordination across markets",
+          "Support for internationally operating companies"
+        ]
+      }
+    ]
+  },
+  "Projects": {
+    "title1": "Projects /",
+    "title2": "References",
+    "focus": "Focus Areas",
+    "areas": [
+      "Project development",
+      "Corporate structuring",
+      "Real estate related projects",
+      "Participation structures",
+      "Strategic business development",
+      "Operational project coordination"
+    ]
+  },
+  "Clients": {
+    "title": "Our Clients",
+    "text": "AP Consulting works with companies, investors, project developers, real estate businesses, general contractors, international business partners and growth-oriented entrepreneurs who value <highlight>structure, efficiency, discretion and long-term development.</highlight>",
+    "list": [
+      "Companies",
+      "Investors",
+      "Project developers",
+      "Real estate businesses",
+      "General contractors",
+      "International business partners",
+      "Growth-oriented entrepreneurs"
+    ]
+  },
+  "Approach": {
+    "title": "How We Work",
+    "subtitle": "Our systematic approach ensures that every project is handled with precision, structure, and a focus on long-term results.",
+    "steps": [
+      {
+        "title": "Understanding the project",
+        "desc": "Analysis of objectives, context and involved partners."
+      },
+      {
+        "title": "Strategic structuring",
+        "desc": "Creating a clear structure for the project, investment or business."
+      },
+      {
+        "title": "Operational coordination",
+        "desc": "Coordination of stages, communication and processes."
+      },
+      {
+        "title": "Implementation support",
+        "desc": "Support until the practical realization of the project."
+      },
+      {
+        "title": "Long-term development",
+        "desc": "Focus on efficiency, stability and long-term development."
+      }
+    ]
+  },
+  "Contact": {
+    "title1": "Let's work",
+    "title2": "together",
+    "pageTitle": "Contact Us",
+    "subtitle": "Get in touch with us to discuss your project, corporate structuring, or strategic consulting needs.",
+    "directContact": "Direct Contact"
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "clients": "Clients",
+    "approach": "Approach",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "text": "Strategic Consulting & International Project Development. Creating Structures For Sustainable Growth.",
+    "contact": "Contact",
+    "legal": "Legal",
+    "rights": "All rights reserved."
+  },
+  "Legal": {
+    "impressum": {
+      "title": "Impressum",
+      "company": "AP Consulting GmbH",
+      "address1": "Buchenweg 6",
+      "address2": "FL-9490 Vaduz",
+      "address3": "Liechtenstein",
+      "email": "info@AP-Consulting.li",
+      "register": "Handelsregister-Nr.: FL-0002.727.534-8",
+      "management": "Geschäftsführung:",
+      "directors": "Vitalij Goriunov (Geschäftsführer mit Einzelunterschrift), Andrei Pitkowski (Geschäftsführer & Gesellschafter mit Einzelunterschrift)"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "This Privacy Policy explains how we collect, use, and protect your personal data in accordance with the General Data Protection Regulation (GDPR).",
+      "controller": "Data Controller",
+      "controllerDesc": "The data controller responsible for the processing of personal data on this website is:",
+      "collection": "Collection and Processing of Personal Data",
+      "collectionDesc": "We process personal data only when strictly necessary. When you contact us (e.g., via contact form, email, or telephone), the data you provide (such as your name, email address, phone number, and project details) will be processed for the purpose of answering your request.",
+      "rights": "Your Rights",
+      "rightsDesc": "You have the right to access, rectify, or erase your personal data. You may also object to the processing of your data at any time."
+    },
+    "terms": {
+      "title": "Terms & Conditions (AGB)",
+      "intro": "General terms and conditions for the services provided by AP Consulting GmbH.",
+      "scope": "1. Scope",
+      "scopeDesc": "These General Terms and Conditions (GTC) apply to all contracts, consulting services, and other business relationships between AP Consulting GmbH and its clients.",
+      "services": "2. Services",
+      "servicesDesc": "The company provides advisory and consulting services focusing on project management, project development, and corporate structuring. The precise scope of services is determined in individual agreements."
+    },
+    "cookies": {
+      "title": "Cookie Settings",
+      "intro": "We use strictly necessary cookies to ensure the basic functionality of the website.",
+      "desc": "Our website does not use tracking or analytical cookies without your explicit consent. Only technical session cookies required for the server to operate correctly are utilized."
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "intro": "The information provided on this website is of a general nature and does not constitute individual advice.",
+      "liability": "Liability for Content",
+      "liabilityDesc": "While we strive to keep the information on our website current and accurate, we do not accept any liability for the accuracy, completeness, or timeliness of the content."
+    }
+  }
+}
