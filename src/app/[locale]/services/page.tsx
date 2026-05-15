@@ -8,13 +8,13 @@ export default function ServicesPage() {
   const servicesRaw = t.raw('list') as { title: string, short: string, items: string[] }[];
   
   const icons = [
-    <Target className="w-8 h-8" />,
-    <Briefcase className="w-8 h-8" />,
-    <Building2 className="w-8 h-8" />,
-    <Layout className="w-8 h-8" />,
-    <Target className="w-8 h-8" />, // Placeholder for property rights
-    <LineChart className="w-8 h-8" />,
-    <Globe className="w-8 h-8" />
+    <Target key="i1" className="w-8 h-8" />,
+    <Briefcase key="i2" className="w-8 h-8" />,
+    <Building2 key="i3" className="w-8 h-8" />,
+    <Layout key="i4" className="w-8 h-8" />,
+    <Target key="i5" className="w-8 h-8" />, // Placeholder for property rights
+    <LineChart key="i6" className="w-8 h-8" />,
+    <Globe key="i7" className="w-8 h-8" />
   ];
 
   const services = servicesRaw.map((s, i) => ({

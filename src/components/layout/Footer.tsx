@@ -45,7 +45,11 @@ export function Footer() {
             <ul className="space-y-2 text-sm opacity-80">
               {footerLinks.map((link) => (
                 <li key={link.name}>
-                  <Link href={link.href as any} className="hover:text-brand-gold transition-colors">
+                  <Link 
+                    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                    href={link.href as any} 
+                    className="hover:text-brand-gold transition-colors"
+                  >
                     {link.name}
                   </Link>
                 </li>

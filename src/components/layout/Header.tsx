@@ -40,6 +40,7 @@ export function Header() {
             {navigation.map((item) => (
               <Link
                 key={item.name}
+                // eslint-disable-next-line @typescript-eslint/no-explicit-any
                 href={item.href as any}
                 className="text-sm font-medium text-foreground/80 hover:text-brand-gold transition-colors"
               >
